@@ -1,0 +1,5 @@
+width=1920
+height=1080
+r_frame_rate=24/1
+nb_frames=583
+duration=24.341333
