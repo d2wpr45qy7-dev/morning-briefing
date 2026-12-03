@@ -1,0 +1,195 @@
+[
+ {
+  "t": "typo",
+  "d": 30,
+  "bg": "cream",
+  "text": "line1"
+ },
+ {
+  "t": "portrait",
+  "d": 20,
+  "who": "tucker",
+  "look": "ink",
+  "side": "right",
+  "accent": "red"
+ },
+ {
+  "t": "close",
+  "d": 12,
+  "who": "tucker",
+  "look": "ink",
+  "focus": "eyes"
+ },
+ {
+  "t": "slices",
+  "d": 18,
+  "who": [
+   "tucker",
+   "vance",
+   "buchanan"
+  ],
+  "look": "blue"
+ },
+ {
+  "t": "typo",
+  "d": 12,
+  "bg": "red",
+  "text": "line2"
+ },
+ {
+  "t": "portrait",
+  "d": 24,
+  "who": "vance",
+  "look": "red",
+  "side": "left",
+  "accent": "blue"
+ },
+ {
+  "t": "close",
+  "d": 14,
+  "who": "vance",
+  "look": "red",
+  "focus": "face"
+ },
+ {
+  "t": "card",
+  "d": 28,
+  "who": "vance",
+  "look": "ink",
+  "card": "news1"
+ },
+ {
+  "t": "portrait",
+  "d": 22,
+  "who": "buchanan",
+  "look": "blue",
+  "side": "right",
+  "accent": "red"
+ },
+ {
+  "t": "close",
+  "d": 12,
+  "who": "buchanan",
+  "look": "ink",
+  "focus": "face"
+ },
+ {
+  "t": "split",
+  "d": 24,
+  "who": [
+   "tucker",
+   "vance",
+   "buchanan"
+  ],
+  "look": "ink"
+ },
+ {
+  "t": "typo",
+  "d": 14,
+  "bg": "blue",
+  "text": "line3"
+ },
+ {
+  "t": "close",
+  "d": 12,
+  "who": "tucker",
+  "look": "red",
+  "focus": "face"
+ },
+ {
+  "t": "seal",
+  "d": 22
+ },
+ {
+  "t": "portrait",
+  "d": 20,
+  "who": "vance",
+  "look": "ink",
+  "side": "right",
+  "accent": "red"
+ },
+ {
+  "t": "slices",
+  "d": 16,
+  "who": [
+   "tucker",
+   "vance",
+   "buchanan",
+   "tucker"
+  ],
+  "look": "red",
+  "dir": "v"
+ },
+ {
+  "t": "typo",
+  "d": 50,
+  "bg": "cream",
+  "text": "line4"
+ },
+ {
+  "t": "flash",
+  "d": 24,
+  "seq": [
+   [
+    "tucker",
+    "red"
+   ],
+   [
+    "vance",
+    "ink"
+   ],
+   [
+    "buchanan",
+    "blue"
+   ],
+   [
+    "vance",
+    "red"
+   ],
+   [
+    "tucker",
+    "ink"
+   ],
+   [
+    "buchanan",
+    "red"
+   ],
+   [
+    "tucker",
+    "blue"
+   ],
+   [
+    "vance",
+    "blue"
+   ]
+  ]
+ },
+ {
+  "t": "card",
+  "d": 30,
+  "who": "tucker",
+  "look": "blue",
+  "card": "tweet1"
+ },
+ {
+  "t": "typo",
+  "d": 26,
+  "bg": "red",
+  "text": "line5"
+ },
+ {
+  "t": "close",
+  "d": 16,
+  "who": "vance",
+  "look": "ink",
+  "focus": "eyes"
+ },
+ {
+  "t": "brand",
+  "d": 82
+ },
+ {
+  "t": "end",
+  "d": 56
+ }
+]
